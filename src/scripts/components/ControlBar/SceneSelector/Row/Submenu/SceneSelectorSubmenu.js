@@ -17,7 +17,7 @@ const SceneSelectorSubmenu = (props) => {
       <button
         className='set-start-scene'
         disabled={props.isStartScene}
-        onClick={ (event, ) => {
+        onClick={ (event,) => {
           handleClick(event, 'setStartScene');
         } }
       >

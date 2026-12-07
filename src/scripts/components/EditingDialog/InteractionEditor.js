@@ -123,7 +123,8 @@ export default class InteractionEditor extends React.Component {
     }
 
     const library = await getLibraryDataFromFields(
-      field, this.params.action.library
+      field,
+      this.params.action.library
     );
 
     this.setState({ library: library });
@@ -150,7 +151,8 @@ export default class InteractionEditor extends React.Component {
     }
 
     this.params = sanitizeInteractionParams(
-      this.params, interactionPosition
+      this.params,
+      interactionPosition
     );
 
     // There is only a default size suitable for 3D scenes. Convert to 2D.

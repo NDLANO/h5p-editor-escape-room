@@ -593,7 +593,8 @@ export default class Main extends React.Component {
   render() {
     const hasScenes = this.context.params.scenes.length > 0;
     const scene = getSceneFromId(
-      this.context.params.scenes, this.state.currentScene
+      this.context.params.scenes,
+      this.state.currentScene
     );
 
     const isInStartingPosition =

@@ -174,7 +174,11 @@ const getNewInteractionPos = (sceneType, cameraPos) => {
  * @param {string} [params.previousSceneType] 360, panorama, static.
  */
 export const sanitizeInteractionGeometry = ({
-  interaction, sceneType, cameraPos, previewSize = {}, previousSceneType
+  interaction,
+  sceneType,
+  cameraPos,
+  previewSize = {},
+  previousSceneType
 }) => {
   if (!isInteractionPositionValid(interaction, sceneType)) {
     interaction.interactionpos = getNewInteractionPos(sceneType, cameraPos);
@@ -260,7 +264,11 @@ export const sanitizeInteractionGeometry = ({
  * @param {string} previousSceneType 360, panorama, static.
  */
 export const sanitizeSceneForm = (
-  params, sceneType, cameraPos, previewSize = {}, previousSceneType
+  params,
+  sceneType,
+  cameraPos,
+  previewSize = {},
+  previousSceneType
 ) => {
   if (!params.cameraStartPosition) {
     params.cameraStartPosition = `${-(Math.PI * (2 / 3))},0`;
@@ -268,7 +276,11 @@ export const sanitizeSceneForm = (
 
   (params.interactions ?? []).forEach((interaction) => {
     sanitizeInteractionGeometry({
-      interaction, sceneType, cameraPos, previewSize, previousSceneType
+      interaction,
+      sceneType,
+      cameraPos,
+      previewSize,
+      previousSceneType
     });
   });
 };
