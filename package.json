@@ -8,11 +8,11 @@
     "lint": "eslint './src/**/*.js'"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.4",
-    "@babel/core": "^8.1.4",
-    "@babel/eslint-parser": "^8.1.2",
-    "@babel/preset-env": "^8.1.4",
-    "@babel/preset-react": "^8.0.1",
+    "@babel/cli": "8.1.5",
+    "@babel/core": "^8.1.5",
+    "@babel/eslint-parser": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-react": "^8.1.5",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "babel-loader": "^10.1.1",
@@ -26,7 +26,7 @@
     "webpack-cli": "^7.3.1"
   },
   "dependencies": {
-    "@babel/plugin-transform-runtime": "^8.1.2",
+    "@babel/plugin-transform-runtime": "^8.1.5",
     "@dnd-kit/abstract": "^0.5.3",
     "@dnd-kit/dom": "^0.5.3",
     "@dnd-kit/helpers": "^0.5.3",
