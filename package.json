@@ -8,9 +8,9 @@
     "lint": "eslint './src/**/*.js'"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.5",
-    "@babel/core": "^8.1.5",
-    "@babel/eslint-parser": "^8.1.5",
+    "@babel/cli": "8.1.7",
+    "@babel/core": "^8.1.7",
+    "@babel/eslint-parser": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-react": "^8.1.5",
     "@types/react": "^19.3.3",
@@ -20,17 +20,17 @@
     "eslint-config-ndla-h5p": "github:ndlano/eslint-config-ndla-h5p",
     "eslint-plugin-react": "^7.37.5",
     "mini-css-extract-plugin": "^2.10.2",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "sass-loader": "^17.1.1",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.3"
   },
   "dependencies": {
-    "@babel/plugin-transform-runtime": "^8.1.5",
-    "@dnd-kit/abstract": "^0.5.3",
-    "@dnd-kit/dom": "^0.5.3",
-    "@dnd-kit/helpers": "^0.5.3",
-    "@dnd-kit/react": "^0.5.3",
+    "@babel/plugin-transform-runtime": "^8.1.6",
+    "@dnd-kit/abstract": "^0.5.4",
+    "@dnd-kit/dom": "^0.5.4",
+    "@dnd-kit/helpers": "^0.5.4",
+    "@dnd-kit/react": "^0.5.4",
     "prop-types": "^15.8.1",
     "react": "^19.3",
     "react-dom": "^19.3"
